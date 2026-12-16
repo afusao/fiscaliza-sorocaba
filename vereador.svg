@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Desenho de exemplo no lugar da foto">
+  <rect width="240" height="240" fill="#E6EEF5"/>
+  <circle cx="120" cy="96" r="46" fill="#12324F"/>
+  <path d="M36 228c10-58 40-86 84-86s74 28 84 86" fill="#12324F"/>
+</svg>
