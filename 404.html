@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fiscaliza Sorocaba</title>
+    <script>
+      // Hosts como o GitHub Pages devolvem este arquivo quando o endereço não existe.
+      // O aplicativo fica na pasta do site e usa rotas com #. Cada passo sobe uma pasta.
+      (function () {
+        var path = location.pathname;
+        if (path === '/' || path === '') return;
+        var trimmed = path.endsWith('/') ? path.slice(0, -1) : path;
+        var slash = trimmed.lastIndexOf('/');
+        var parent = slash <= 0 ? '/' : trimmed.slice(0, slash + 1);
+        if (parent === path) return;
+        location.replace(parent + location.search + location.hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Abrindo…</p>
+  </body>
+</html>
